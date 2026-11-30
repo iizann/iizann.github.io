@@ -3,24 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Izan Lopez — Portfolio</title>
-    <meta name="description" content="Portfolio de Izan Lopez: técnico en sistemas microinformáticos y redes, estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM).">
-    <meta property="og:title" content="Izan Lopez — Portfolio">
-    <meta property="og:description" content="Técnico SMR y estudiante de DAM. Proyectos, habilidades y contacto.">
+    <title>Izan López — Portfolio</title>
+    <meta name="description" content="Portfolio de Izan López: estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM) y técnico en SMR. Proyectos en Java, MySQL, Python y web.">
+    <meta property="og:title" content="Izan López — Portfolio">
+    <meta property="og:description" content="Estudiante de DAM y técnico SMR. Proyectos en Java, MySQL, Python y web.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://iizann.github.io/">
+    <meta name="theme-color" content="#0a0a0f">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0a0f'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='%2300d4ff' font-family='monospace' font-weight='700'>IL</text></svg>">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- NAVBAR -->
     <nav>
-        <div class="nav-logo">Izan Lopez</div>
+        <a href="#inicio" class="nav-logo">Izan López</a>
         <ul class="nav-links">
-            <li><a href="#inicio">Inicio</a></li>
             <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
             <li><a href="#experiencia">Experiencia</a></li>
-            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#formacion">Formación</a></li>
             <li><a href="#contacto">Contacto</a></li>
         </ul>
     </nav>
@@ -30,14 +33,15 @@
     <!-- HERO -->
     <section id="inicio">
         <div class="hero-content">
+            <p class="hero-estado"><span class="punto"></span> Buscando prácticas o primer puesto como desarrollador junior</p>
             <p class="hero-saludo">Hola, soy</p>
-            <h1 class="hero-nombre">Izan Lopez</h1>
-            <h2 class="hero-titulo">Técnico SMR <span>|</span> Estudiante de DAM</h2>
-            <p class="hero-desc">Apasionado por la tecnología y el desarrollo de software. Basado en Madrid, España.</p>
+            <h1 class="hero-nombre">Izan López</h1>
+            <h2 class="hero-titulo">Estudiante de DAM <span>|</span> Técnico SMR</h2>
+            <p class="hero-desc">Programo en Java, diseño bases de datos con MySQL y tengo base sólida en sistemas y redes. Madrid, España.</p>
             <div class="hero-btns">
                 <a href="#proyectos" class="btn-primary">Ver proyectos</a>
                 <a href="cv/CV_Izan_Lopez_Pizarro.pdf" class="btn-secondary" download>Descargar CV</a>
-                <a href="#contacto" class="btn-secondary">Contacto</a>
+                <a href="https://github.com/iizann" target="_blank" rel="noopener" class="btn-secondary">GitHub</a>
             </div>
         </div>
     </section>
@@ -48,20 +52,18 @@
         <h2 class="seccion-titulo">¿Quién soy?</h2>
         <div class="sobre-grid">
             <div class="sobre-texto">
-                <p>Soy Izan Lopez, técnico en Sistemas Microinformáticos y Redes con ganas de seguir creciendo en el mundo del desarrollo de software.</p>
-                <br>
-                <p>Actualmente estudio el Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM) en Xtart Alcorcón, con el objetivo de especializarme en la creación de aplicaciones y soluciones tecnológicas.</p>
-                <br>
-                <p>Me apasiona la tecnología y el mundo IT, y estoy en una etapa de formación continua donde cada día aprendo algo nuevo. Ahora mismo estoy con Java, bases de datos y lenguajes de marcas.</p>
+                <p>Soy técnico en Sistemas Microinformáticos y Redes y ahora estudio el Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM) en Xtart Alcorcón.</p>
+                <p>En DAM estoy aprendiendo Java y programación orientada a objetos, diseño de bases de datos relacionales con MySQL, lenguajes de marcas (HTML, CSS, XML) y entornos de desarrollo con Git y GitHub. Me gusta aprender construyendo: cada tema de clase acaba convertido en un proyecto.</p>
+                <p>Antes de programar estuve en tres prácticas de soporte técnico y sistemas, así que estoy acostumbrado a resolver incidencias reales y a tratar con usuarios.</p>
             </div>
             <div class="sobre-info">
                 <div class="info-item">
                     <span class="info-label">Ubicación</span>
-                    <span class="info-valor">Griñón, Madrid</span>
+                    <span class="info-valor">Griñón, Madrid · presencial o híbrido</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Estudiando</span>
-                    <span class="info-valor">DAM · Xtart Alcorcón</span>
+                    <span class="info-valor">1.º DAM · Xtart Alcorcón</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Titulado en</span>
@@ -73,9 +75,106 @@
                 </div>
                 <div class="info-item">
                     <span class="info-label">Idiomas</span>
-                    <span class="info-valor">Español · Inglés A2 (Cambridge)</span>
+                    <span class="info-valor">Español nativo · Inglés A2 (Cambridge)</span>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos">
+        <div class="seccion-label">// proyectos</div>
+        <h2 class="seccion-titulo">Lo que he construido</h2>
+
+        <!-- Proyecto destacado -->
+        <article class="proyecto-destacado">
+            <div class="destacado-texto">
+                <div class="proyecto-tag">Java · Proyecto destacado</div>
+                <h3 class="destacado-titulo">Aventura Faro</h3>
+                <p class="proyecto-desc">Juego de aventura de texto por consola. Despiertas en el sótano de un faro abandonado y tienes que llegar a la azotea o escapar por el muelle. Tiene 13 escenas, 4 finales distintos, sistema de vidas e inventario.</p>
+                <ul class="destacado-lista">
+                    <li>Tres minijuegos programados desde cero: piedra, papel o tijera, ahorcado y blackjack.</li>
+                    <li>El blackjack usa clases propias (<code>Carta</code>, <code>Baraja</code> y <code>Mano</code>), con el As valiendo 11 o 1.</li>
+                    <li>Validación de toda la entrada del usuario: no acepta letras, números fuera de rango ni símbolos.</li>
+                    <li>Unas 800 líneas de código, documentado en un README completo.</li>
+                </ul>
+                <div class="chips">
+                    <span>Java 17</span><span>POO</span><span>IntelliJ IDEA</span><span>Git</span>
+                </div>
+                <div class="proyecto-links">
+                    <a href="https://github.com/iizann/aventura-faro" target="_blank" rel="noopener" class="proyecto-link">Ver código →</a>
+                </div>
+            </div>
+            <div class="consola" aria-hidden="true">
+                <div class="consola-barra"><span></span><span></span><span></span></div>
+<pre><span class="c-azul">=== AVENTURA FARO ===</span>
+Despiertas en el sótano de un faro
+abandonado. No recuerdas cómo has
+llegado aquí.
+
+<span class="c-gris">Vidas: ♥ ♥ ♥   Inventario: llave</span>
+
+1 - Subir las escaleras
+2 - Registrar el baúl
+
+<span class="c-azul">&gt;</span> <span class="cursor">_</span></pre>
+            </div>
+        </article>
+
+        <div class="proyectos-grid">
+            <article class="proyecto-card">
+                <div class="proyecto-tag">MySQL · MariaDB · Trabajo en equipo</div>
+                <h3 class="proyecto-titulo">Base de datos de Aventura Faro</h3>
+                <p class="proyecto-desc">Diseño completo de la base de datos del juego: diagrama entidad-relación, modelo relacional y script SQL. Guarda jugadores, partidas, escenas, opciones e inventario. Yo me encargué del script: claves foráneas, restricciones <code>CHECK</code> y <code>UNIQUE</code>, y reglas <code>ON DELETE CASCADE</code> o <code>RESTRICT</code> según el caso.</p>
+                <div class="chips"><span>SQL</span><span>Diagrama E/R</span><span>Dia</span></div>
+            </article>
+
+            <article class="proyecto-card">
+                <div class="proyecto-tag">IA · Claude API · En desarrollo</div>
+                <h3 class="proyecto-titulo">Clara, asistente de voz</h3>
+                <p class="proyecto-desc">Asistente de voz con inteligencia artificial pensado para personas mayores que viven solas. Se le habla por voz, recuerda lo que le cuentan y avisa de la medicación. Diseñé las reglas de conversación y usé herramientas de IA para programarlo.</p>
+                <div class="chips"><span>Claude API</span><span>Voz</span></div>
+                <div class="proyecto-links">
+                    <span class="proyecto-pronto">Demo bajo petición</span>
+                </div>
+            </article>
+
+            <article class="proyecto-card">
+                <div class="proyecto-tag">Python</div>
+                <h3 class="proyecto-titulo">Tres en raya</h3>
+                <p class="proyecto-desc">El clásico tres en raya por consola contra el ordenador. Dibuja el tablero, valida cada movimiento y detecta casillas ocupadas, victoria y empate.</p>
+                <div class="chips"><span>Python</span><span>Lógica</span></div>
+                <div class="proyecto-links">
+                    <a href="https://github.com/iizann/3-en-raya-" target="_blank" rel="noopener" class="proyecto-link">Ver código →</a>
+                </div>
+            </article>
+
+            <article class="proyecto-card">
+                <div class="proyecto-tag">HTML · CSS · WordPress</div>
+                <h3 class="proyecto-titulo">Web de empresa — Proyecto final SMR</h3>
+                <p class="proyecto-desc">Web corporativa hecha como trabajo de fin de grado, con secciones de servicios, proceso de trabajo, tecnologías, testimonios y contacto.</p>
+                <div class="chips"><span>HTML</span><span>CSS</span><span>WordPress</span></div>
+                <div class="proyecto-links">
+                    <a href="https://github.com/iizann/tfg-empresa-web-" target="_blank" rel="noopener" class="proyecto-link">Ver código →</a>
+                </div>
+            </article>
+
+            <article class="proyecto-card">
+                <div class="proyecto-tag">Cisco Packet Tracer</div>
+                <h3 class="proyecto-titulo">Laboratorio de redes</h3>
+                <p class="proyecto-desc">Diseño y simulación de una red doméstica segura, con configuración de router y switch y políticas básicas de red.</p>
+                <div class="chips"><span>Redes</span><span>Routing</span><span>Switching</span></div>
+            </article>
+
+            <article class="proyecto-card">
+                <div class="proyecto-tag">HTML · CSS</div>
+                <h3 class="proyecto-titulo">Este portfolio</h3>
+                <p class="proyecto-desc">Web personal hecha a mano, sin plantillas ni frameworks, publicada con GitHub Pages y adaptada a móvil.</p>
+                <div class="chips"><span>HTML</span><span>CSS</span><span>GitHub Pages</span></div>
+                <div class="proyecto-links">
+                    <a href="https://github.com/iizann/iizann.github.io" target="_blank" rel="noopener" class="proyecto-link">Ver código →</a>
+                </div>
+            </article>
         </div>
     </section>
 
@@ -85,34 +184,34 @@
         <h2 class="seccion-titulo">¿Qué sé hacer?</h2>
         <div class="habilidades-grid">
             <div class="habilidad-card">
-                <div class="habilidad-icono">💻</div>
+                <div class="habilidad-icono">☕</div>
                 <div class="habilidad-nombre">Programación</div>
-                <p class="habilidad-desc">Python (básico), Java (aprendiendo)</p>
-            </div>
-            <div class="habilidad-card">
-                <div class="habilidad-icono">🌍</div>
-                <div class="habilidad-nombre">Desarrollo web</div>
-                <p class="habilidad-desc">HTML, CSS, WordPress</p>
+                <p class="habilidad-desc">Java: clases y objetos, métodos, condicionales, bucles y validación de entrada. Python básico (certificado Cisco).</p>
             </div>
             <div class="habilidad-card">
                 <div class="habilidad-icono">🗄️</div>
                 <div class="habilidad-nombre">Bases de datos</div>
-                <p class="habilidad-desc">SQL y modelado (aprendiendo)</p>
+                <p class="habilidad-desc">MySQL / MariaDB. Diagramas E/R, modelo relacional, claves primarias y foráneas, restricciones y consultas con JOIN.</p>
+            </div>
+            <div class="habilidad-card">
+                <div class="habilidad-icono">🌍</div>
+                <div class="habilidad-nombre">Web y marcas</div>
+                <p class="habilidad-desc">HTML, CSS, XML y WordPress. Webs adaptadas a móvil.</p>
+            </div>
+            <div class="habilidad-card">
+                <div class="habilidad-icono">🔧</div>
+                <div class="habilidad-nombre">Herramientas de desarrollo</div>
+                <p class="habilidad-desc">Git y GitHub, IntelliJ IDEA, VS Code, XAMPP, Dia.</p>
             </div>
             <div class="habilidad-card">
                 <div class="habilidad-icono">🖥️</div>
                 <div class="habilidad-nombre">Sistemas y hardware</div>
-                <p class="habilidad-desc">Windows 10/11, Windows Server, Linux Ubuntu. Montaje, mantenimiento y reparación de equipos</p>
+                <p class="habilidad-desc">Windows 10/11, Windows Server (básico), Linux Ubuntu. Montaje, mantenimiento y diagnóstico de averías.</p>
             </div>
             <div class="habilidad-card">
                 <div class="habilidad-icono">🌐</div>
-                <div class="habilidad-nombre">Redes y seguridad</div>
-                <p class="habilidad-desc">Direccionamiento IP, routers y switches, Cisco Packet Tracer, seguridad básica en redes</p>
-            </div>
-            <div class="habilidad-card">
-                <div class="habilidad-icono">📦</div>
-                <div class="habilidad-nombre">Herramientas</div>
-                <p class="habilidad-desc">Microsoft 365, Google Workspace</p>
+                <div class="habilidad-nombre">Redes</div>
+                <p class="habilidad-desc">Direccionamiento IP, cableado estructurado, routers y switches, Cisco Packet Tracer y seguridad básica.</p>
             </div>
         </div>
     </section>
@@ -121,61 +220,56 @@
     <section id="experiencia">
         <div class="seccion-label">// experiencia</div>
         <h2 class="seccion-titulo">Dónde he trabajado</h2>
-        <div class="proyectos-grid">
-            <div class="proyecto-card">
-                <div class="proyecto-tag">mar. 2026 – actualidad</div>
-                <h3 class="proyecto-titulo">Becario de soporte técnico</h3>
-                <p class="proyecto-desc">iempresa, agencia de marketing digital (en remoto). Soporte técnico en Windows, Microsoft 365 y Google Workspace, y edición de sitios web con WordPress, HTML y CSS.</p>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-fecha">mar. 2026 – actualidad</div>
+                <h3 class="timeline-puesto">Becario de soporte técnico</h3>
+                <p class="timeline-empresa">iempresa · agencia de marketing digital · en remoto</p>
+                <ul>
+                    <li>Soporte a usuarios en Windows 10/11, Microsoft 365 y Google Workspace.</li>
+                    <li>Edición de sitios web con WordPress, HTML y CSS.</li>
+                    <li>Montaje y mantenimiento de equipos.</li>
+                </ul>
             </div>
-            <div class="proyecto-card">
-                <div class="proyecto-tag">abr. – may. 2025</div>
-                <h3 class="proyecto-titulo">Becario en diferentes departamentos</h3>
-                <p class="proyecto-desc">Ideas y Proyectos Promocionales. Rotación por distintas áreas de la empresa y apoyo en tareas operativas.</p>
+            <div class="timeline-item">
+                <div class="timeline-fecha">abr. – may. 2025</div>
+                <h3 class="timeline-puesto">Becario en diferentes departamentos</h3>
+                <p class="timeline-empresa">Ideas y Proyectos Promocionales · Madrid</p>
+                <ul>
+                    <li>Rotación por varias áreas, con apoyo en las tareas operativas de cada una.</li>
+                </ul>
             </div>
-            <div class="proyecto-card">
-                <div class="proyecto-tag">mar. 2025</div>
-                <h3 class="proyecto-titulo">Becario técnico de sistemas</h3>
-                <p class="proyecto-desc">ICT Informática, Cálculo y Técnica. Instalación y configuración de equipos y de Windows, diagnóstico de incidencias y mantenimiento.</p>
+            <div class="timeline-item">
+                <div class="timeline-fecha">mar. 2025</div>
+                <h3 class="timeline-puesto">Becario técnico de sistemas</h3>
+                <p class="timeline-empresa">ICT Informática, Cálculo y Técnica · Madrid</p>
+                <ul>
+                    <li>Instalación y configuración de equipos, periféricos y Windows.</li>
+                    <li>Diagnóstico de incidencias de hardware y software y mantenimiento.</li>
+                </ul>
             </div>
         </div>
     </section>
 
-    <!-- PROYECTOS -->
-    <section id="proyectos">
-        <div class="seccion-label">// proyectos</div>
-        <h2 class="seccion-titulo">Lo que he construido</h2>
+    <!-- FORMACIÓN -->
+    <section id="formacion">
+        <div class="seccion-label">// formación</div>
+        <h2 class="seccion-titulo">Qué he estudiado</h2>
         <div class="proyectos-grid">
             <div class="proyecto-card">
-                <div class="proyecto-tag">HTML · CSS · WordPress</div>
-                <h3 class="proyecto-titulo">Web Empresa — Proyecto final SMR</h3>
-                <p class="proyecto-desc">Sitio web corporativo desarrollado como proyecto final del ciclo. Diseño moderno con secciones de servicios, proceso, tecnologías y contacto.</p>
-                <div class="proyecto-links">
-                    <a href="https://github.com/iizann/tfg-empresa-web-" target="_blank" rel="noopener" class="proyecto-link">GitHub →</a>
-                </div>
+                <div class="proyecto-tag">sept. 2026 – actualidad</div>
+                <h3 class="proyecto-titulo">CFGS Desarrollo de Aplicaciones Multiplataforma</h3>
+                <p class="proyecto-desc">Xtart Alcorcón. Programación (Java), Bases de Datos, Lenguajes de Marcas, Entornos de Desarrollo e Inteligencia Artificial.</p>
             </div>
             <div class="proyecto-card">
-                <div class="proyecto-tag">Cisco Packet Tracer</div>
-                <h3 class="proyecto-titulo">Laboratorio de Redes</h3>
-                <p class="proyecto-desc">Diseño y simulación de una red doméstica segura. Configuración de router y switch y aplicación de políticas básicas de red.</p>
-                <div class="proyecto-links">
-                    <span class="proyecto-pronto">Repositorio próximamente</span>
-                </div>
+                <div class="proyecto-tag">sept. 2024 – jun. 2026</div>
+                <h3 class="proyecto-titulo">CFGM Sistemas Microinformáticos y Redes</h3>
+                <p class="proyecto-desc">La Salle Griñón. Windows y Windows Server, redes, montaje de equipos y ofimática.</p>
             </div>
             <div class="proyecto-card">
-                <div class="proyecto-tag">Microsoft 365 · Google Workspace</div>
-                <h3 class="proyecto-titulo">Sistema de Inscripción a Talleres</h3>
-                <p class="proyecto-desc">Formularios para gestionar las inscripciones a talleres escolares. Los alumnos podían apuntarse al taller de su elección.</p>
-                <div class="proyecto-links">
-                    <span class="proyecto-pronto">Repositorio próximamente</span>
-                </div>
-            </div>
-            <div class="proyecto-card">
-                <div class="proyecto-tag">Java · SQL</div>
-                <h3 class="proyecto-titulo">Próximos proyectos</h3>
-                <p class="proyecto-desc">Estoy aprendiendo Java y bases de datos en DAM. Aquí irán mis próximos proyectos de programación, con su código en GitHub.</p>
-                <div class="proyecto-links">
-                    <a href="https://github.com/iizann" target="_blank" rel="noopener" class="proyecto-link">Mi GitHub →</a>
-                </div>
+                <div class="proyecto-tag">may. 2026</div>
+                <h3 class="proyecto-titulo">Python Essentials 1</h3>
+                <p class="proyecto-desc">Cisco Networking Academy. Credencial verificable en Credly.</p>
             </div>
         </div>
     </section>
@@ -184,7 +278,7 @@
     <section id="contacto">
         <div class="seccion-label">// contacto</div>
         <h2 class="seccion-titulo">Hablemos</h2>
-        <p class="contacto-desc">Busco prácticas o un primer puesto como desarrollador junior. Si tienes una propuesta o quieres conectar, escríbeme.</p>
+        <p class="contacto-desc">Busco prácticas o un primer puesto como desarrollador junior. Disponibilidad inmediata, presencial o híbrido en la Comunidad de Madrid.</p>
         <div class="contacto-links">
             <a href="mailto:izanlopezpiz@gmail.com" class="contacto-item">
                 <span class="contacto-icono">📧</span>
@@ -198,13 +292,17 @@
                 <span class="contacto-icono">🐙</span>
                 <span>GitHub</span>
             </a>
+            <a href="cv/CV_Izan_Lopez_Pizarro.pdf" class="contacto-item" download>
+                <span class="contacto-icono">📄</span>
+                <span>Descargar CV (PDF)</span>
+            </a>
         </div>
     </section>
 
     </main>
 
     <footer>
-        <p>Diseñado y desarrollado por <span>Izan Lopez</span> · 2026</p>
+        <p>Diseñado y programado por <span>Izan López</span> · 2026</p>
     </footer>
 
 </body>
